@@ -97,5 +97,6 @@ is included through a CDN.
 -   Improve accessibility and add input validation for all fields.
 
 ## Author
+by sukhdev sahu
+galgotias university
 
-Add your name, course, college, and contact details here.
